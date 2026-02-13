@@ -1,0 +1,7 @@
+{
+  "name": "Samim School Management System",
+  "description": "A comprehensive school management system to manage students, fees, and various fund sources. It provides a centralized dashboard for a clear overview of student enrollment and financial status, including fee payments, grants, and contributions from committee members and staff.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
